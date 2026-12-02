@@ -6110,15 +6110,18 @@ input[type="number"] {
   color: var(--ink);
 }
 /* Ruling 5: the source line is a plain Inter 12.5 button with a 44 px
-   target; it opens the why tip (never on hover). */
+   target; it opens the why tip (never on hover).
+   #562 S2 (R145 self-ruled): 4 px each side (CHOSEN), taken back by the
+   margin so nothing moves; the inset ring below then clears the text by 2 px.
+   A Default word (42.45 px) reaches 50.45 px wide by padding only (#557 g). */
 .workbench .w-src {
   appearance: none;
   display: inline-flex;
   align-items: center;
   gap: 4px;
   min-height: 44px;
-  padding: 0;
-  margin: 0;
+  padding: 0 4px;
+  margin: 0 -4px;
   border: 0;
   background: none;
   text-align: left;
@@ -6139,17 +6142,11 @@ input[type="number"] {
 .workbench .w-src.is-guess {
   color: var(--warn);
 }
-/* #557 g (Ryan, 2026-11-24): "The three "Default" links in About the work
-   reach 44 px wide by padding only, with nothing else moving."  The word
-   measures 42.45 px; 2 px each side (CHOSEN) makes the target 46.45, and the
-   margin takes the same 2 px back so the word and its neighbours stay put. */
-.workbench .w-src[data-source="default"] {
-  padding: 0 2px;
-  margin: 0 -2px;
-}
+/* #562 S1 (R145 self-ruled): the ring sits inside the button, as the Undo
+   link's does, so it stops at the label's bottom edge instead of crossing it. */
 .workbench .w-src:focus-visible {
   outline: 2px solid var(--act);
-  outline-offset: 2px;
+  outline-offset: -2px;
 }
 .workbench .w-tip-line {
   margin: 0;

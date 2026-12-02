@@ -202,10 +202,17 @@ describe("#557 the spacing round's page fixes (stylesheet)", () => {
     expect(css.indexOf("\n.workbench .w-hours-row .w-link {\n")).toBeGreaterThan(css.indexOf("\n.workbench .w-link {\n"));
   });
 
-  it("g: a Default source line gains 2 px each side by padding, taken back by the margin", () => {
-    const d = top('.workbench .w-src[data-source="default"]');
-    expect(d).toMatch(/padding: 0 2px;/);
-    expect(d).toMatch(/margin: 0 -2px;/);
-    expect(css.indexOf('\n.workbench .w-src[data-source="default"] {\n')).toBeGreaterThan(css.indexOf("\n.workbench .w-src {\n"));
+  it("g (#562 S2): every source line, Default included, gains 4 px each side by padding, taken back by the margin", () => {
+    const d = top(".workbench .w-src");
+    expect(d).toMatch(/padding: 0 4px;/);
+    expect(d).toMatch(/margin: 0 -4px;/);
+    // One rule sizes every source line: the Default-only override is gone.
+    expect(css).not.toContain('.w-src[data-source="default"]');
+  });
+
+  it("#562 S1: a source line's focus ring sits inside the button, so it can't cross the label above", () => {
+    const f = top(".workbench .w-src:focus-visible");
+    expect(f).toMatch(/outline: 2px solid var\(--act\);/);
+    expect(f).toMatch(/outline-offset: -2px;/);
   });
 });
