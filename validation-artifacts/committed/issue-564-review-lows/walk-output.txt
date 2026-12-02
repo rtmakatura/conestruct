@@ -1,0 +1,45 @@
+768 errors: none
+  noBar     Reset NOT shown: frame 706x150 bar false zoom column | overlaps 0 | outside 0 | under 44 0
+  tap       Reset shown: frame 706x300 bar true zoom row | overlaps 0 | outside 0 | under 44 0
+  closed    Reset shown: frame 706x300 bar false zoom column | overlaps 0 | outside 0 | under 44 0
+  noBar200  Reset NOT shown: frame 706x150 bar false zoom column | overlaps where-open-picker x band-aerial-hide | outside 0 | under 44 0
+  tap200    Reset shown: frame 706x300 bar true zoom row | overlaps 0 | outside 0 | under 44 0
+  closed200 Reset shown: frame 706x300 bar false zoom column | overlaps 0 | outside 0 | under 44 0
+  Change link: "Change" 58.66x44 | card after it: closed
+  Change link @200: "Change" 109.31x44 | card after it: closed
+600 errors: none
+  noBar     Reset NOT shown: frame 538x150 bar false zoom column | overlaps 0 | outside 0 | under 44 0
+  tap       Reset shown: frame 538x300 bar true zoom row | overlaps 0 | outside 0 | under 44 0
+  closed    Reset shown: frame 538x300 bar false zoom column | overlaps 0 | outside 0 | under 44 0
+  noBar200  Reset NOT shown: frame 538x150 bar false zoom column | overlaps where-open-picker x band-aerial-hide | outside 0 | under 44 0
+  tap200    Reset shown: frame 538x300 bar true zoom row | overlaps 0 | outside 0 | under 44 0
+  closed200 Reset shown: frame 538x300 bar false zoom column | overlaps band-aerial-attribution x band-aerial-legend | outside 0 | under 44 0
+  Change link: "Change" 58.66x44 | card after it: closed
+  Change link @200: "Change" 109.31x44 | card after it: closed
+1440 errors: none
+  noBar     Reset shown: frame 411x655 bar false zoom column | overlaps 0 | outside 0 | under 44 0
+  tap       Reset shown: frame 411x655 bar true zoom column | overlaps 0 | outside 0 | under 44 0
+  closed    Reset shown: frame 411x655 bar false zoom column | overlaps 0 | outside 0 | under 44 0
+  noBar200  Reset shown: frame 411x1075.5 bar false zoom column | overlaps 0 | outside 0 | under 44 0
+  tap200    Reset shown: frame 411x1069.5 bar true zoom column | overlaps band-aerial-bar x where-open-picker | outside 0 | under 44 0
+  closed200 Reset shown: frame 411x655 bar false zoom column | overlaps where-open-picker x band-aerial-legend | outside 0 | under 44 0
+  Change link: "Change" 58.66x44 | card after it: closed
+  Change link @200: "Change" 109.31x44 | card after it: closed
+1198 errors: none
+  noBar     Reset shown: frame 411x655 bar false zoom column | overlaps 0 | outside 0 | under 44 0
+  tap       Reset shown: frame 411x655 bar true zoom column | overlaps 0 | outside 0 | under 44 0
+  closed    Reset shown: frame 411x655 bar false zoom column | overlaps 0 | outside 0 | under 44 0
+  noBar200  Reset shown: frame 411x1075.5 bar false zoom column | overlaps 0 | outside 0 | under 44 0
+  tap200    Reset shown: frame 411x1069.5 bar true zoom column | overlaps band-aerial-bar x where-open-picker | outside 0 | under 44 0
+  closed200 Reset shown: frame 411x655 bar false zoom column | overlaps where-open-picker x band-aerial-legend | outside 0 | under 44 0
+  Change link: "Change" 58.66x44 | card after it: closed
+  Change link @200: "Change" 109.31x44 | card after it: closed
+390 errors: none
+  noBar     Reset NOT shown: frame 328x150 bar false zoom column | overlaps 0 | outside 0 | under 44 0
+  tap       Reset shown: frame 328x250 bar true zoom column | overlaps 0 | outside 0 | under 44 0
+  closed    Reset shown: frame 328x250 bar false zoom column | overlaps 0 | outside band-aerial-legend | under 44 0
+  noBar200  Reset NOT shown: frame 328x150 bar false zoom column | overlaps 0 | outside 0 | under 44 0
+  tap200    Reset shown: frame 328x250 bar true zoom column | overlaps band-aerial-bar x where-open-picker; band-aerial-bar x Zoom in; band-aerial-big-map x Reset to the whole corridor | outside band-aerial-big-map | under 44 0
+  closed200 Reset shown: frame 328x250 bar false zoom column | overlaps 0 | outside band-aerial-legend | under 44 0
+  Change link: "Change" 298x44 | card after it: closed
+  Change link @200: "Change" 298x44 | card after it: closed

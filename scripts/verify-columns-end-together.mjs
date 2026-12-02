@@ -65,6 +65,10 @@
 // node_modules) finds 0 violations in the band.  Then WHERE is reopened
 // and read as the other WHERE states (#469's band height).  The repo had
 // no other permanent 44 px or axe script, so they live here.
+// #564 item 4 (R145 self-ruled): the 44 px boxes #557 made (the collapsed
+// rows' "Change", d; the small aerial's zoom buttons, e) are measured too,
+// both ways, in every WHERE reading and every What reading, so a CSS change
+// that keeps the rules' text but shrinks a box fails here.
 // #526 (Ryan, 2026-11-11, item 1 ruling 2: "The Work dates row never
 // changes height. ... Add these states to #490's columns check."): the
 // `what` phase also walks the Work dates result line through its ruled
@@ -229,6 +233,12 @@ function readWhere() {
     q: (q("[data-testid=where-questions] .nyq-q")?.innerText ?? "").trim().slice(0, 40) || null,
     overlaps: marksOverlaps(frame),
     spills: bandSpills(),
+    // #564 item 4: the aerial's zoom buttons and any collapsed row's
+    // "Change", each at least 44 px both ways (#557 d and e).
+    small: [...document.querySelectorAll(".workbench .a-fact .a-lk, .workbench .a-aerial-zbtn")].filter(shown)
+      .map((e) => ({ e, r: e.getBoundingClientRect() })).filter(({ r }) => r.width < 44 || r.height < 44)
+      .map(({ e, r }) => `${e.getAttribute("aria-label") ?? e.textContent.trim()} ${+r.width.toFixed(2)}x${+r.height.toFixed(2)}px`),
+    zoomButtons: [...document.querySelectorAll(".workbench .a-aerial-zbtn")].filter(shown).length,
     // Amendment 4: at 519 px and under the attribution line is under the
     // frame, in flow (so it overlaps nothing by construction).
     attribution: (() => {
@@ -401,6 +411,13 @@ function readWhat() {
   const ctl = [...band.querySelectorAll("button, a[href], input, select, textarea, summary, [role=option], [role=radio], [role=button], [role=checkbox]")].filter(shown);
   const name = (e) => (e.getAttribute("aria-label") || e.innerText || e.className || e.tagName).toString().replace(/\s+/g, " ").trim().slice(0, 30);
   const under = ctl.filter((e) => e.getBoundingClientRect().height < 44).map((e) => `${name(e)} ${Math.round(e.getBoundingClientRect().height * 100) / 100}px`);
+  // #564 item 4: the collapsed rows' "Change" (WHERE's, above this band)
+  // and the aerial's zoom buttons, measured both ways (#557 d and e).
+  for (const e of document.querySelectorAll(".workbench .a-fact .a-lk, .workbench .a-aerial-zbtn")) {
+    if (band.contains(e) || !shown(e)) continue;
+    const r = e.getBoundingClientRect();
+    if (r.width < 44 || r.height < 44) under.push(`${name(e)} ${Math.round(r.width * 100) / 100}x${Math.round(r.height * 100) / 100}px`);
+  }
   const rows = [...band.querySelectorAll("[data-testid=what-guesses] .a-cell")].map((e) => ({ id: e.getAttribute("data-testid"), top: +(e.getBoundingClientRect().top + scrollY).toFixed(2) }));
   // #526 ruling 2: the Work dates cell (its grid row's height) and its line.
   const wd = band.querySelector("[data-testid=cell-work-dates]");
@@ -537,9 +554,9 @@ async function one(w, h, zoom) {
         s.shot = `${tag}-${String(n++).padStart(2, "0")}-${name}.png`;
         await p.locator("[data-testid=band-where]").screenshot({ path: path.join(OUT, s.shot) }).catch(() => {});
       }
-      const ok = (!s.twoCol || (s.frameDiff === 0 && s.colDiff === 0)) && s.overlaps.length === 0 && s.spills.length === 0;
-      const verdict = s.overlaps.length || s.spills.length ? "FAIL" : s.twoCol ? (ok ? "PASS" : "FAIL") : "ONE COLUMN";
-      console.log(`${tag} ${name.padEnd(26)} ${verdict} | frame↔last ${s.frameDiff ?? "-"} px | column↔column ${s.colDiff ?? "-"} px | marks overlaps ${s.overlaps.length ? s.overlaps.join(", ") : "0"} (attribution ${s.attribution}) | past the band ${s.spills.length ? s.spills.join(", ") : "0"} | band ${s.band?.h ?? "-"} | last ${s.lastIs} | lines ${s.lines.join(",") || "-"}${s.roadLines ? ` | road lines ${s.roadLines}` : ""}`);
+      const ok = (!s.twoCol || (s.frameDiff === 0 && s.colDiff === 0)) && s.overlaps.length === 0 && s.spills.length === 0 && s.small.length === 0;
+      const verdict = s.overlaps.length || s.spills.length || s.small.length ? "FAIL" : s.twoCol ? (ok ? "PASS" : "FAIL") : "ONE COLUMN";
+      console.log(`${tag} ${name.padEnd(26)} ${verdict} | frame↔last ${s.frameDiff ?? "-"} px | column↔column ${s.colDiff ?? "-"} px | marks overlaps ${s.overlaps.length ? s.overlaps.join(", ") : "0"} (attribution ${s.attribution}) | past the band ${s.spills.length ? s.spills.join(", ") : "0"} | under 44 ${s.small.length ? s.small.join(", ") : "0"} | band ${s.band?.h ?? "-"} | last ${s.lastIs} | lines ${s.lines.join(",") || "-"}${s.roadLines ? ` | road lines ${s.roadLines}` : ""}`);
       return s;
     };
     const pick = (testid) => p.locator(`label.nyq-answer:has([data-testid=${testid}])`).first().click();
@@ -988,7 +1005,7 @@ for (const [w, h] of SIZES) {
     const r = await one(w, h, z);
     all.push(r);
     if (r.errors.length) { failed = true; console.log(`${r.tag} ERRORS ${r.errors.join(" | ")}`); }
-    for (const s of r.steps) if ((s.twoCol && (s.frameDiff !== 0 || s.colDiff !== 0)) || s.overlaps.length || s.spills.length) failed = true;
+    for (const s of r.steps) if ((s.twoCol && (s.frameDiff !== 0 || s.colDiff !== 0)) || s.overlaps.length || s.spills.length || s.small.length) failed = true;
     if (!r.steps.some((s) => s.twoCol)) console.log(`${r.tag} WHERE never in two columns at this size`);
     if (r.outline && !r.outline.marks) failed = true;
     if (r.whatSteps.some((s) => !s.ok)) failed = true;
@@ -1008,6 +1025,8 @@ console.log(`  WHERE band: aerial ↔ right column, ${whereStates.size} states x
 const ov = all.flatMap((r) => r.steps);
 console.log(`  WHERE frame: controls and lines against Mapbox's logo and attribution, ${ov.length} readings (${all.length} size/zoom runs): ${ov.filter((s) => s.overlaps.length).length} with an overlap`);
 console.log(`  WHERE band: every text-bearing element against the band's bottom, ${ov.length} readings: ${ov.filter((s) => s.spills.length).length} past it`);
+const zb = ov.filter((s) => s.zoomButtons);
+console.log(`  WHERE 44 px (#564): the aerial's zoom buttons and any collapsed row's Change, ${ov.length} readings (zoom shown in ${zb.length}): ${ov.filter((s) => s.small.length).length} under 44 px`);
 for (const r of all) if (r.outline) console.log(`  Generate outline map placeholder (${r.tag}): marks ${r.outline.marks ? "drawn" : "MISSING"}, attribution "${r.outline.text}"${r.outline.shot ? `, crop ${r.outline.shot}` : ""}`);
 const byLayout = new Map();
 for (const r of all) for (const row of r.rows) {

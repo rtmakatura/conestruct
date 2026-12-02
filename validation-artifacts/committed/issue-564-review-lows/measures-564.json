@@ -1,0 +1,2307 @@
+{
+ "site": "http://localhost:3564",
+ "sizes": {
+  "390": {
+   "viewport": [
+    390,
+    844
+   ],
+   "errors": [],
+   "noBarReset": false,
+   "noBar": {
+    "frame": {
+     "w": 328,
+     "h": 150
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 210,
+      "t": 9,
+      "r": 319,
+      "b": 53,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-hide",
+      "l": 223,
+      "t": 70,
+      "r": 319,
+      "b": 114,
+      "w": 95.75,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 122,
+      "r": 93,
+      "b": 141,
+      "w": 84,
+      "h": 19
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "tapReset": true,
+   "tap": {
+    "frame": {
+     "w": 328,
+     "h": 250
+    },
+    "hasBar": true,
+    "zoomDirection": "column",
+    "bar": "Tap the intersection nearest the work",
+    "boxes": [
+     {
+      "name": "band-aerial-bar",
+      "l": 1,
+      "t": 1,
+      "r": 327,
+      "b": 45,
+      "w": 326,
+      "h": 44
+     },
+     {
+      "name": "where-open-picker",
+      "l": 210,
+      "t": 73,
+      "r": 319,
+      "b": 117,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-big-map",
+      "l": 128,
+      "t": 170,
+      "r": 319,
+      "b": 214,
+      "w": 190.84,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 222,
+      "r": 93,
+      "b": 241,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "Zoom in",
+      "l": 9,
+      "t": 73,
+      "r": 53,
+      "b": 117,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 9,
+      "t": 121,
+      "r": 53,
+      "b": 165,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 9,
+      "t": 169,
+      "r": 61,
+      "b": 213,
+      "w": 51.61,
+      "h": 44
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "zoomRules": 259,
+   "noBarReset200": false,
+   "noBar200": {
+    "frame": {
+     "w": 328,
+     "h": 150
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 134,
+      "t": 9,
+      "r": 319,
+      "b": 53,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-hide",
+      "l": 162,
+      "t": 70,
+      "r": 319,
+      "b": 114,
+      "w": 157.48,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 122,
+      "r": 93,
+      "b": 141,
+      "w": 84,
+      "h": 19
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "tapReset200": true,
+   "tap200": {
+    "frame": {
+     "w": 328,
+     "h": 250
+    },
+    "hasBar": true,
+    "zoomDirection": "column",
+    "bar": "Tap the intersection nearest the work",
+    "boxes": [
+     {
+      "name": "band-aerial-bar",
+      "l": 1,
+      "t": 1,
+      "r": 327,
+      "b": 85,
+      "w": 326,
+      "h": 83.59
+     },
+     {
+      "name": "where-open-picker",
+      "l": 134,
+      "t": 73,
+      "r": 319,
+      "b": 117,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-big-map",
+      "l": -29,
+      "t": 170,
+      "r": 319,
+      "b": 214,
+      "w": 347.69,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 222,
+      "r": 93,
+      "b": 241,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "Zoom in",
+      "l": 9,
+      "t": 73,
+      "r": 53,
+      "b": 117,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 9,
+      "t": 121,
+      "r": 53,
+      "b": 165,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 9,
+      "t": 169,
+      "r": 94,
+      "b": 213,
+      "w": 85.2,
+      "h": 44
+     }
+    ],
+    "overlaps": [
+     "band-aerial-bar x where-open-picker",
+     "band-aerial-bar x Zoom in",
+     "band-aerial-big-map x Reset to the whole corridor"
+    ],
+    "outside": [
+     "band-aerial-big-map"
+    ],
+    "under44": []
+   },
+   "change": {
+    "text": "Change",
+    "w": 298,
+    "h": 44
+   },
+   "closedCard": "closed",
+   "closedReset": true,
+   "closed": {
+    "frame": {
+     "w": 328,
+     "h": 250
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 210,
+      "t": 9,
+      "r": 319,
+      "b": 53,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 222,
+      "r": 93,
+      "b": 241,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "Zoom in",
+      "l": 275,
+      "t": 61,
+      "r": 319,
+      "b": 105,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 275,
+      "t": 109,
+      "r": 319,
+      "b": 153,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 267,
+      "t": 157,
+      "r": 319,
+      "b": 201,
+      "w": 51.61,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-legend",
+      "l": 0,
+      "t": 290,
+      "r": 328,
+      "b": 354,
+      "w": 328,
+      "h": 64.25
+     }
+    ],
+    "overlaps": [],
+    "outside": [
+     "band-aerial-legend"
+    ],
+    "under44": []
+   },
+   "change200": {
+    "text": "Change",
+    "w": 298,
+    "h": 44
+   },
+   "closedCard200": "closed",
+   "closedReset200": true,
+   "closed200": {
+    "frame": {
+     "w": 328,
+     "h": 250
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 134,
+      "t": 9,
+      "r": 319,
+      "b": 53,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 222,
+      "r": 93,
+      "b": 241,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "Zoom in",
+      "l": 275,
+      "t": 61,
+      "r": 319,
+      "b": 105,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 275,
+      "t": 109,
+      "r": 319,
+      "b": 153,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 234,
+      "t": 157,
+      "r": 319,
+      "b": 201,
+      "w": 85.2,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-legend",
+      "l": 0,
+      "t": 353,
+      "r": 328,
+      "b": 548,
+      "w": 328,
+      "h": 195.5
+     }
+    ],
+    "overlaps": [],
+    "outside": [
+     "band-aerial-legend"
+    ],
+    "under44": []
+   }
+  },
+  "600": {
+   "viewport": [
+    600,
+    900
+   ],
+   "errors": [],
+   "noBarReset": false,
+   "noBar": {
+    "frame": {
+     "w": 538,
+     "h": 150
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 420,
+      "t": 9,
+      "r": 529,
+      "b": 53,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-hide",
+      "l": 433,
+      "t": 70,
+      "r": 529,
+      "b": 114,
+      "w": 95.75,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 122,
+      "r": 93,
+      "b": 141,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 192,
+      "t": 122,
+      "r": 537,
+      "b": 138,
+      "w": 345.36,
+      "h": 15.75
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "tapReset": true,
+   "tap": {
+    "frame": {
+     "w": 538,
+     "h": 300
+    },
+    "hasBar": true,
+    "zoomDirection": "row",
+    "bar": "Tap the intersection nearest the work",
+    "boxes": [
+     {
+      "name": "band-aerial-bar",
+      "l": 1,
+      "t": 1,
+      "r": 537,
+      "b": 45,
+      "w": 536,
+      "h": 44
+     },
+     {
+      "name": "where-open-picker",
+      "l": 420,
+      "t": 53,
+      "r": 529,
+      "b": 97,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-big-map",
+      "l": 338,
+      "t": 220,
+      "r": 529,
+      "b": 264,
+      "w": 190.84,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 272,
+      "r": 93,
+      "b": 291,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 192,
+      "t": 272,
+      "r": 537,
+      "b": 288,
+      "w": 345.36,
+      "h": 15.75
+     },
+     {
+      "name": "Zoom in",
+      "l": 381,
+      "t": 105,
+      "r": 425,
+      "b": 149,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 429,
+      "t": 105,
+      "r": 473,
+      "b": 149,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 477,
+      "t": 105,
+      "r": 529,
+      "b": 149,
+      "w": 51.61,
+      "h": 44
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "zoomRules": 259,
+   "noBarReset200": false,
+   "noBar200": {
+    "frame": {
+     "w": 538,
+     "h": 150
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 344,
+      "t": 9,
+      "r": 529,
+      "b": 53,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-hide",
+      "l": 372,
+      "t": 7,
+      "r": 529,
+      "b": 51,
+      "w": 157.48,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 122,
+      "r": 93,
+      "b": 141,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 9,
+      "t": 59,
+      "r": 537,
+      "b": 122,
+      "w": 528,
+      "h": 63
+     }
+    ],
+    "overlaps": [
+     "where-open-picker x band-aerial-hide"
+    ],
+    "outside": [],
+    "under44": []
+   },
+   "tapReset200": true,
+   "tap200": {
+    "frame": {
+     "w": 538,
+     "h": 300
+    },
+    "hasBar": true,
+    "zoomDirection": "row",
+    "bar": "Tap the intersection nearest the work",
+    "boxes": [
+     {
+      "name": "band-aerial-bar",
+      "l": 1,
+      "t": 1,
+      "r": 537,
+      "b": 47,
+      "w": 536,
+      "h": 45.8
+     },
+     {
+      "name": "where-open-picker",
+      "l": 344,
+      "t": 53,
+      "r": 529,
+      "b": 97,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-big-map",
+      "l": 181,
+      "t": 157,
+      "r": 529,
+      "b": 201,
+      "w": 347.69,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 272,
+      "r": 93,
+      "b": 291,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 9,
+      "t": 209,
+      "r": 537,
+      "b": 272,
+      "w": 528,
+      "h": 63
+     },
+     {
+      "name": "Zoom in",
+      "l": 348,
+      "t": 105,
+      "r": 392,
+      "b": 149,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 396,
+      "t": 105,
+      "r": 440,
+      "b": 149,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 444,
+      "t": 105,
+      "r": 529,
+      "b": 149,
+      "w": 85.2,
+      "h": 44
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "change": {
+    "text": "Change",
+    "w": 58.66,
+    "h": 44
+   },
+   "closedCard": "closed",
+   "closedReset": true,
+   "closed": {
+    "frame": {
+     "w": 538,
+     "h": 300
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 420,
+      "t": 9,
+      "r": 529,
+      "b": 53,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 272,
+      "r": 93,
+      "b": 291,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 192,
+      "t": 272,
+      "r": 537,
+      "b": 288,
+      "w": 345.36,
+      "h": 15.75
+     },
+     {
+      "name": "Zoom in",
+      "l": 485,
+      "t": 61,
+      "r": 529,
+      "b": 105,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 485,
+      "t": 109,
+      "r": 529,
+      "b": 153,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 477,
+      "t": 157,
+      "r": 529,
+      "b": 201,
+      "w": 51.61,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-legend",
+      "l": 8,
+      "t": 8,
+      "r": 142,
+      "b": 136,
+      "w": 133.86,
+      "h": 127.75
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "change200": {
+    "text": "Change",
+    "w": 109.31,
+    "h": 44
+   },
+   "closedCard200": "closed",
+   "closedReset200": true,
+   "closed200": {
+    "frame": {
+     "w": 538,
+     "h": 300
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 344,
+      "t": 9,
+      "r": 529,
+      "b": 53,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 272,
+      "r": 93,
+      "b": 291,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 9,
+      "t": 209,
+      "r": 537,
+      "b": 272,
+      "w": 528,
+      "h": 63
+     },
+     {
+      "name": "Zoom in",
+      "l": 485,
+      "t": 61,
+      "r": 529,
+      "b": 105,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 485,
+      "t": 109,
+      "r": 529,
+      "b": 153,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 444,
+      "t": 157,
+      "r": 529,
+      "b": 201,
+      "w": 85.2,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-legend",
+      "l": 8,
+      "t": 8,
+      "r": 226,
+      "b": 230,
+      "w": 217.72,
+      "h": 221.5
+     }
+    ],
+    "overlaps": [
+     "band-aerial-attribution x band-aerial-legend"
+    ],
+    "outside": [],
+    "under44": []
+   }
+  },
+  "768": {
+   "viewport": [
+    768,
+    900
+   ],
+   "errors": [],
+   "noBarReset": false,
+   "noBar": {
+    "frame": {
+     "w": 706,
+     "h": 150
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 588,
+      "t": 9,
+      "r": 697,
+      "b": 53,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-hide",
+      "l": 601,
+      "t": 70,
+      "r": 697,
+      "b": 114,
+      "w": 95.75,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 122,
+      "r": 93,
+      "b": 141,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 360,
+      "t": 122,
+      "r": 705,
+      "b": 138,
+      "w": 345.36,
+      "h": 15.75
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "tapReset": true,
+   "tap": {
+    "frame": {
+     "w": 706,
+     "h": 300
+    },
+    "hasBar": true,
+    "zoomDirection": "row",
+    "bar": "Tap the intersection nearest the work",
+    "boxes": [
+     {
+      "name": "band-aerial-bar",
+      "l": 1,
+      "t": 1,
+      "r": 705,
+      "b": 45,
+      "w": 704,
+      "h": 44
+     },
+     {
+      "name": "where-open-picker",
+      "l": 588,
+      "t": 53,
+      "r": 697,
+      "b": 97,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-big-map",
+      "l": 506,
+      "t": 220,
+      "r": 697,
+      "b": 264,
+      "w": 190.84,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 272,
+      "r": 93,
+      "b": 291,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 360,
+      "t": 272,
+      "r": 705,
+      "b": 288,
+      "w": 345.36,
+      "h": 15.75
+     },
+     {
+      "name": "Zoom in",
+      "l": 549,
+      "t": 105,
+      "r": 593,
+      "b": 149,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 597,
+      "t": 105,
+      "r": 641,
+      "b": 149,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 645,
+      "t": 105,
+      "r": 697,
+      "b": 149,
+      "w": 51.61,
+      "h": 44
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "zoomRules": 259,
+   "noBarReset200": false,
+   "noBar200": {
+    "frame": {
+     "w": 706,
+     "h": 150
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 512,
+      "t": 9,
+      "r": 697,
+      "b": 53,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-hide",
+      "l": 540,
+      "t": 39,
+      "r": 697,
+      "b": 83,
+      "w": 157.48,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 122,
+      "r": 93,
+      "b": 141,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 30,
+      "t": 91,
+      "r": 705,
+      "b": 122,
+      "w": 674.64,
+      "h": 31.5
+     }
+    ],
+    "overlaps": [
+     "where-open-picker x band-aerial-hide"
+    ],
+    "outside": [],
+    "under44": []
+   },
+   "tapReset200": true,
+   "tap200": {
+    "frame": {
+     "w": 706,
+     "h": 300
+    },
+    "hasBar": true,
+    "zoomDirection": "row",
+    "bar": "Tap the intersection nearest the work",
+    "boxes": [
+     {
+      "name": "band-aerial-bar",
+      "l": 1,
+      "t": 1,
+      "r": 705,
+      "b": 47,
+      "w": 704,
+      "h": 45.8
+     },
+     {
+      "name": "where-open-picker",
+      "l": 512,
+      "t": 53,
+      "r": 697,
+      "b": 97,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-big-map",
+      "l": 349,
+      "t": 189,
+      "r": 697,
+      "b": 233,
+      "w": 347.69,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 272,
+      "r": 93,
+      "b": 291,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 30,
+      "t": 241,
+      "r": 705,
+      "b": 272,
+      "w": 674.64,
+      "h": 31.5
+     },
+     {
+      "name": "Zoom in",
+      "l": 516,
+      "t": 105,
+      "r": 560,
+      "b": 149,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 564,
+      "t": 105,
+      "r": 608,
+      "b": 149,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 612,
+      "t": 105,
+      "r": 697,
+      "b": 149,
+      "w": 85.2,
+      "h": 44
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "change": {
+    "text": "Change",
+    "w": 58.66,
+    "h": 44
+   },
+   "closedCard": "closed",
+   "closedReset": true,
+   "closed": {
+    "frame": {
+     "w": 706,
+     "h": 300
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 588,
+      "t": 9,
+      "r": 697,
+      "b": 53,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 272,
+      "r": 93,
+      "b": 291,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 360,
+      "t": 272,
+      "r": 705,
+      "b": 288,
+      "w": 345.36,
+      "h": 15.75
+     },
+     {
+      "name": "Zoom in",
+      "l": 653,
+      "t": 61,
+      "r": 697,
+      "b": 105,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 653,
+      "t": 109,
+      "r": 697,
+      "b": 153,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 645,
+      "t": 157,
+      "r": 697,
+      "b": 201,
+      "w": 51.61,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-legend",
+      "l": 8,
+      "t": 8,
+      "r": 142,
+      "b": 136,
+      "w": 133.86,
+      "h": 127.75
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "change200": {
+    "text": "Change",
+    "w": 109.31,
+    "h": 44
+   },
+   "closedCard200": "closed",
+   "closedReset200": true,
+   "closed200": {
+    "frame": {
+     "w": 706,
+     "h": 300
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 512,
+      "t": 9,
+      "r": 697,
+      "b": 53,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 272,
+      "r": 93,
+      "b": 291,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 30,
+      "t": 241,
+      "r": 705,
+      "b": 272,
+      "w": 674.64,
+      "h": 31.5
+     },
+     {
+      "name": "Zoom in",
+      "l": 653,
+      "t": 61,
+      "r": 697,
+      "b": 105,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 653,
+      "t": 109,
+      "r": 697,
+      "b": 153,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 612,
+      "t": 157,
+      "r": 697,
+      "b": 201,
+      "w": 85.2,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-legend",
+      "l": 8,
+      "t": 8,
+      "r": 226,
+      "b": 230,
+      "w": 217.72,
+      "h": 221.5
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   }
+  },
+  "1198": {
+   "viewport": [
+    1198,
+    930
+   ],
+   "errors": [],
+   "noBarReset": true,
+   "noBar": {
+    "frame": {
+     "w": 411,
+     "h": 655
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 293,
+      "t": 9,
+      "r": 402,
+      "b": 53,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 627,
+      "r": 93,
+      "b": 646,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 65,
+      "t": 611,
+      "r": 410,
+      "b": 627,
+      "w": 345.36,
+      "h": 15.75
+     },
+     {
+      "name": "Zoom in",
+      "l": 358,
+      "t": 61,
+      "r": 402,
+      "b": 105,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 358,
+      "t": 109,
+      "r": 402,
+      "b": 153,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 350,
+      "t": 157,
+      "r": 402,
+      "b": 201,
+      "w": 51.61,
+      "h": 44
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "tapReset": true,
+   "tap": {
+    "frame": {
+     "w": 411,
+     "h": 655
+    },
+    "hasBar": true,
+    "zoomDirection": "column",
+    "bar": "Tap the intersection nearest the work",
+    "boxes": [
+     {
+      "name": "band-aerial-bar",
+      "l": 1,
+      "t": 1,
+      "r": 410,
+      "b": 45,
+      "w": 409,
+      "h": 44
+     },
+     {
+      "name": "where-open-picker",
+      "l": 293,
+      "t": 53,
+      "r": 402,
+      "b": 97,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-big-map",
+      "l": 211,
+      "t": 559,
+      "r": 402,
+      "b": 603,
+      "w": 190.84,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 627,
+      "r": 93,
+      "b": 646,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 65,
+      "t": 611,
+      "r": 410,
+      "b": 627,
+      "w": 345.36,
+      "h": 15.75
+     },
+     {
+      "name": "Zoom in",
+      "l": 358,
+      "t": 105,
+      "r": 402,
+      "b": 149,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 358,
+      "t": 153,
+      "r": 402,
+      "b": 197,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 350,
+      "t": 201,
+      "r": 402,
+      "b": 245,
+      "w": 51.61,
+      "h": 44
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "zoomRules": 259,
+   "noBarReset200": true,
+   "noBar200": {
+    "frame": {
+     "w": 411,
+     "h": 1075.5
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 217,
+      "t": 9,
+      "r": 402,
+      "b": 53,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 1048,
+      "r": 93,
+      "b": 1067,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 9,
+      "t": 953,
+      "r": 410,
+      "b": 1048,
+      "w": 401,
+      "h": 94.5
+     },
+     {
+      "name": "Zoom in",
+      "l": 358,
+      "t": 61,
+      "r": 402,
+      "b": 105,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 358,
+      "t": 109,
+      "r": 402,
+      "b": 153,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 317,
+      "t": 157,
+      "r": 402,
+      "b": 201,
+      "w": 85.2,
+      "h": 44
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "tapReset200": true,
+   "tap200": {
+    "frame": {
+     "w": 411,
+     "h": 1069.5
+    },
+    "hasBar": true,
+    "zoomDirection": "column",
+    "bar": "Tap the intersection nearest the work",
+    "boxes": [
+     {
+      "name": "band-aerial-bar",
+      "l": 1,
+      "t": 1,
+      "r": 410,
+      "b": 85,
+      "w": 409,
+      "h": 83.59
+     },
+     {
+      "name": "where-open-picker",
+      "l": 217,
+      "t": 53,
+      "r": 402,
+      "b": 97,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-big-map",
+      "l": 54,
+      "t": 895,
+      "r": 402,
+      "b": 939,
+      "w": 347.69,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 1042,
+      "r": 93,
+      "b": 1061,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 9,
+      "t": 947,
+      "r": 410,
+      "b": 1042,
+      "w": 401,
+      "h": 94.5
+     },
+     {
+      "name": "Zoom in",
+      "l": 358,
+      "t": 105,
+      "r": 402,
+      "b": 149,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 358,
+      "t": 153,
+      "r": 402,
+      "b": 197,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 317,
+      "t": 201,
+      "r": 402,
+      "b": 245,
+      "w": 85.2,
+      "h": 44
+     }
+    ],
+    "overlaps": [
+     "band-aerial-bar x where-open-picker"
+    ],
+    "outside": [],
+    "under44": []
+   },
+   "change": {
+    "text": "Change",
+    "w": 58.66,
+    "h": 44
+   },
+   "closedCard": "closed",
+   "closedReset": true,
+   "closed": {
+    "frame": {
+     "w": 411,
+     "h": 655
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 293,
+      "t": 9,
+      "r": 402,
+      "b": 53,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 627,
+      "r": 93,
+      "b": 646,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 65,
+      "t": 611,
+      "r": 410,
+      "b": 627,
+      "w": 345.36,
+      "h": 15.75
+     },
+     {
+      "name": "Zoom in",
+      "l": 358,
+      "t": 61,
+      "r": 402,
+      "b": 105,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 358,
+      "t": 109,
+      "r": 402,
+      "b": 153,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 350,
+      "t": 157,
+      "r": 402,
+      "b": 201,
+      "w": 51.61,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-legend",
+      "l": 8,
+      "t": 8,
+      "r": 142,
+      "b": 136,
+      "w": 133.86,
+      "h": 127.75
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "change200": {
+    "text": "Change",
+    "w": 109.31,
+    "h": 44
+   },
+   "closedCard200": "closed",
+   "closedReset200": true,
+   "closed200": {
+    "frame": {
+     "w": 411,
+     "h": 655
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 217,
+      "t": 9,
+      "r": 402,
+      "b": 53,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 627,
+      "r": 93,
+      "b": 646,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 9,
+      "t": 533,
+      "r": 410,
+      "b": 627,
+      "w": 401,
+      "h": 94.5
+     },
+     {
+      "name": "Zoom in",
+      "l": 358,
+      "t": 61,
+      "r": 402,
+      "b": 105,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 358,
+      "t": 109,
+      "r": 402,
+      "b": 153,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 317,
+      "t": 157,
+      "r": 402,
+      "b": 201,
+      "w": 85.2,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-legend",
+      "l": 8,
+      "t": 8,
+      "r": 226,
+      "b": 230,
+      "w": 217.72,
+      "h": 221.5
+     }
+    ],
+    "overlaps": [
+     "where-open-picker x band-aerial-legend"
+    ],
+    "outside": [],
+    "under44": []
+   }
+  },
+  "1440": {
+   "viewport": [
+    1440,
+    900
+   ],
+   "errors": [],
+   "noBarReset": true,
+   "noBar": {
+    "frame": {
+     "w": 411,
+     "h": 655
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 293,
+      "t": 9,
+      "r": 402,
+      "b": 53,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 627,
+      "r": 93,
+      "b": 646,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 65,
+      "t": 611,
+      "r": 410,
+      "b": 627,
+      "w": 345.36,
+      "h": 15.75
+     },
+     {
+      "name": "Zoom in",
+      "l": 358,
+      "t": 61,
+      "r": 402,
+      "b": 105,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 358,
+      "t": 109,
+      "r": 402,
+      "b": 153,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 350,
+      "t": 157,
+      "r": 402,
+      "b": 201,
+      "w": 51.61,
+      "h": 44
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "tapReset": true,
+   "tap": {
+    "frame": {
+     "w": 411,
+     "h": 655
+    },
+    "hasBar": true,
+    "zoomDirection": "column",
+    "bar": "Tap the intersection nearest the work",
+    "boxes": [
+     {
+      "name": "band-aerial-bar",
+      "l": 1,
+      "t": 1,
+      "r": 410,
+      "b": 45,
+      "w": 409,
+      "h": 44
+     },
+     {
+      "name": "where-open-picker",
+      "l": 293,
+      "t": 53,
+      "r": 402,
+      "b": 97,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-big-map",
+      "l": 211,
+      "t": 559,
+      "r": 402,
+      "b": 603,
+      "w": 190.84,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 627,
+      "r": 93,
+      "b": 646,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 65,
+      "t": 611,
+      "r": 410,
+      "b": 627,
+      "w": 345.36,
+      "h": 15.75
+     },
+     {
+      "name": "Zoom in",
+      "l": 358,
+      "t": 105,
+      "r": 402,
+      "b": 149,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 358,
+      "t": 153,
+      "r": 402,
+      "b": 197,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 350,
+      "t": 201,
+      "r": 402,
+      "b": 245,
+      "w": 51.61,
+      "h": 44
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "zoomRules": 259,
+   "noBarReset200": true,
+   "noBar200": {
+    "frame": {
+     "w": 411,
+     "h": 1075.5
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 217,
+      "t": 9,
+      "r": 402,
+      "b": 53,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 1048,
+      "r": 93,
+      "b": 1067,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 9,
+      "t": 953,
+      "r": 410,
+      "b": 1048,
+      "w": 401,
+      "h": 94.5
+     },
+     {
+      "name": "Zoom in",
+      "l": 358,
+      "t": 61,
+      "r": 402,
+      "b": 105,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 358,
+      "t": 109,
+      "r": 402,
+      "b": 153,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 317,
+      "t": 157,
+      "r": 402,
+      "b": 201,
+      "w": 85.2,
+      "h": 44
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "tapReset200": true,
+   "tap200": {
+    "frame": {
+     "w": 411,
+     "h": 1069.5
+    },
+    "hasBar": true,
+    "zoomDirection": "column",
+    "bar": "Tap the intersection nearest the work",
+    "boxes": [
+     {
+      "name": "band-aerial-bar",
+      "l": 1,
+      "t": 1,
+      "r": 410,
+      "b": 85,
+      "w": 409,
+      "h": 83.59
+     },
+     {
+      "name": "where-open-picker",
+      "l": 217,
+      "t": 53,
+      "r": 402,
+      "b": 97,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-big-map",
+      "l": 54,
+      "t": 895,
+      "r": 402,
+      "b": 939,
+      "w": 347.69,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 1042,
+      "r": 93,
+      "b": 1061,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 9,
+      "t": 947,
+      "r": 410,
+      "b": 1042,
+      "w": 401,
+      "h": 94.5
+     },
+     {
+      "name": "Zoom in",
+      "l": 358,
+      "t": 105,
+      "r": 402,
+      "b": 149,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 358,
+      "t": 153,
+      "r": 402,
+      "b": 197,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 317,
+      "t": 201,
+      "r": 402,
+      "b": 245,
+      "w": 85.2,
+      "h": 44
+     }
+    ],
+    "overlaps": [
+     "band-aerial-bar x where-open-picker"
+    ],
+    "outside": [],
+    "under44": []
+   },
+   "change": {
+    "text": "Change",
+    "w": 58.66,
+    "h": 44
+   },
+   "closedCard": "closed",
+   "closedReset": true,
+   "closed": {
+    "frame": {
+     "w": 411,
+     "h": 655
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 293,
+      "t": 9,
+      "r": 402,
+      "b": 53,
+      "w": 108.52,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 627,
+      "r": 93,
+      "b": 646,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 65,
+      "t": 611,
+      "r": 410,
+      "b": 627,
+      "w": 345.36,
+      "h": 15.75
+     },
+     {
+      "name": "Zoom in",
+      "l": 358,
+      "t": 61,
+      "r": 402,
+      "b": 105,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 358,
+      "t": 109,
+      "r": 402,
+      "b": 153,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 350,
+      "t": 157,
+      "r": 402,
+      "b": 201,
+      "w": 51.61,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-legend",
+      "l": 8,
+      "t": 8,
+      "r": 142,
+      "b": 136,
+      "w": 133.86,
+      "h": 127.75
+     }
+    ],
+    "overlaps": [],
+    "outside": [],
+    "under44": []
+   },
+   "change200": {
+    "text": "Change",
+    "w": 109.31,
+    "h": 44
+   },
+   "closedCard200": "closed",
+   "closedReset200": true,
+   "closed200": {
+    "frame": {
+     "w": 411,
+     "h": 655
+    },
+    "hasBar": false,
+    "zoomDirection": "column",
+    "bar": null,
+    "boxes": [
+     {
+      "name": "where-open-picker",
+      "l": 217,
+      "t": 9,
+      "r": 402,
+      "b": 53,
+      "w": 185.03,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-logo",
+      "l": 9,
+      "t": 627,
+      "r": 93,
+      "b": 646,
+      "w": 84,
+      "h": 19
+     },
+     {
+      "name": "band-aerial-attribution",
+      "l": 9,
+      "t": 533,
+      "r": 410,
+      "b": 627,
+      "w": 401,
+      "h": 94.5
+     },
+     {
+      "name": "Zoom in",
+      "l": 358,
+      "t": 61,
+      "r": 402,
+      "b": 105,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Zoom out",
+      "l": 358,
+      "t": 109,
+      "r": 402,
+      "b": 153,
+      "w": 44,
+      "h": 44
+     },
+     {
+      "name": "Reset to the whole corridor",
+      "l": 317,
+      "t": 157,
+      "r": 402,
+      "b": 201,
+      "w": 85.2,
+      "h": 44
+     },
+     {
+      "name": "band-aerial-legend",
+      "l": 8,
+      "t": 8,
+      "r": 226,
+      "b": 230,
+      "w": 217.72,
+      "h": 221.5
+     }
+    ],
+    "overlaps": [
+     "where-open-picker x band-aerial-legend"
+    ],
+    "outside": [],
+    "under44": []
+   }
+  }
+ }
+}

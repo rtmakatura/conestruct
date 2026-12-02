@@ -4545,9 +4545,11 @@ input[type="number"] {
   }
 }
 
-/* Rule 134 — the fact link.  Rule 15 puts its hit box at 32 px at 1440
-   and 44 px at 380; #264 died with the rail, and this is the rule that
-   replaces it.  No disabled state: rule 134 says a fact line either
+/* Rule 134 — the link type.  Alone, .a-lk sizes the info toggles
+   (FieldCell, InfoToggle): 32 px at 1440, 44 px at 480 and under (rule
+   163, below).  The collapsed rows' "Change" is .a-lk with .wq-link, a
+   44 px box at every width since #557 d (".workbench .a-fact .a-lk",
+   after .wq-link).  No disabled state: rule 134 says a fact line either
    offers a link or offers a provenance word. */
 .workbench .a-lk {
   font-family: var(--font-mono);

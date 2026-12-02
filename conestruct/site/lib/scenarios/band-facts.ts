@@ -40,12 +40,13 @@ export type BandId = "where" | "what" | "generate";
  *  Shell state only; it never rides the wire.  See rulings.md, "D1". */
 export type KindState = "none" | "picked" | "confirmed";
 
-/** Rule 58's verbs.  "MOVE" is Part 1 §7.14's — a map position is a drag,
- *  not a field edit.  "SET" marks an unset optional.
- *  #557 (Ryan, 2026-11-24): "The closed Where row's "CHANGE" becomes
- *  "Change"".  The collapsed rows' link is written as it reads, in the row
- *  actions' style; nothing uppercases it. */
-export type FactVerb = "Change" | "MOVE" | "SET" | "CHANGE ONE THING";
+/** Rule 58's verb.  #557 (Ryan, 2026-11-24): "The closed Where row's
+ *  "CHANGE" becomes "Change"".  The collapsed rows' link is written as it
+ *  reads, in the row actions' style; nothing uppercases it.  #564: "Change"
+ *  is the only verb a fact line produces; "MOVE", "SET" and "CHANGE ONE
+ *  THING" were never produced here and are gone (the ledger's own verbs are
+ *  move-ledger.ts's MoveVerb). */
+export type FactVerb = "Change";
 
 export interface BandFact {
   id: BandId;
