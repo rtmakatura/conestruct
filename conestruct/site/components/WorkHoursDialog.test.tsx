@@ -839,6 +839,58 @@ describe("#555: both views run 6 am to 6 am", () => {
     expect(css).toMatch(/\.workbench \.whd-cap\.is-near \{\s*transform: none;/);
   });
 
+  it("#559 S1: Loveland's shape puts 5:30 pm on a second line; Lakewood's and Denver's labels stay on one", () => {
+    const lines = () => {
+      const ruler = screen.getByTestId("hours-ruler");
+      return {
+        block: ruler.querySelector(".whd-labels")!.classList.contains("has-line2"),
+        caps: [...ruler.querySelectorAll(".whd-cap")].map((c) => [c.textContent, c.classList.contains("is-line2")]),
+      };
+    };
+    // Loveland: bans 7 to 8:30 am and 4:30 to 5:30 pm on arterials and collectors.
+    open({
+      block: kinds({
+        allowed: [
+          [0, 7],
+          [8.5, 16.5],
+          [17.5, 24],
+        ],
+      }),
+      start: 9,
+      end: 15,
+    });
+    expect(lines()).toEqual({
+      block: true,
+      caps: [
+        ["7 am", false],
+        ["8:30 am", false],
+        ["4:30 pm", false],
+        ["5:30 pm", true],
+      ],
+    });
+    cleanup();
+    // Lakewood's shape (the closest pairs the list offers, 2 and 2.5 hours).
+    open({
+      block: kinds({
+        allowed: [
+          [0, 7],
+          [9, 15.5],
+          [18, 24],
+        ],
+      }),
+      start: 9,
+      end: 15,
+    });
+    expect(lines().block).toBe(false);
+    expect(lines().caps.every(([, two]) => !two)).toBe(true);
+    cleanup();
+    open({ block: denverBlock(denverDays("inside")), start: 9, end: 15 });
+    expect(lines().block).toBe(false);
+    const css = readFileSync(join(__dirname, "..", "app", "globals.css"), "utf-8").replace(/\r\n/g, "\n");
+    expect(css).toMatch(/\.workbench \.whd-labels\.has-line2 \{\s*height: 36px;/);
+    expect(css).toMatch(/\.workbench \.whd-cap\.is-line2 \{\s*top: 18px;/);
+  });
+
   it("the sizes hold: a 28 px track and 240 px columns (globals.css)", () => {
     const css = readFileSync(join(__dirname, "..", "app", "globals.css"), "utf-8").replace(/\r\n/g, "\n");
     expect(css).toMatch(/\.workbench \.whd-track \{[^}]*height: 28px;/);

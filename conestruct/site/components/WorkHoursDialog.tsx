@@ -53,6 +53,13 @@ const TICKS = [6, 12, 18, MIDNIGHT, 30];
 // S11, CHOSEN: two labels centred on their hours need about 4 hours between
 // them at 390 (a 292 px track is 12.2 px an hour; "3:30 pm" is 50 px wide).
 const NEAR = 4;
+// #559 (R145 self-ruled S1): a label that would overlap the one before it on
+// the ruler's label line drops to a second line.  CHOSEN: widths estimated at
+// 390, the narrowest ruler (292 px track, 12.17 px an hour), at 7.5 px a
+// character (measured 7.2: "3:30 pm" 50.3 px, "7 am" 28.8 px), with 2 px clear.
+const PX_PER_HOUR = 292 / (E - S);
+const PX_PER_CHAR = 7.5;
+const CLEAR_PX = 2;
 const DAY_NAMES = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 
 const pct = (x: number) => `${(((x - S) / (E - S)) * 100).toFixed(2)}%`;
@@ -65,6 +72,29 @@ export interface Piece {
   b: number;
   cutA: boolean;
   cutB: boolean;
+}
+
+/** A label on the ruler: its hour, its text, and whether it is set from its
+ *  hour (S11's `is-near`) rather than centred on it. */
+interface Cap {
+  at: number;
+  text: string;
+  near: boolean;
+}
+
+/** #559: the line each label sits on, 0 or 1, in order along the ruler.  A
+ *  label goes on the first line unless it would overlap the label before it
+ *  there. */
+function capLines(caps: Cap[]): number[] {
+  const right = [-Infinity, -Infinity];
+  return caps.map(({ at, text, near }) => {
+    const w = text.length * PX_PER_CHAR;
+    const x = (at - S) * PX_PER_HOUR;
+    const left = near ? x : x - w / 2;
+    const line = left >= right[0] + CLEAR_PX ? 0 : 1;
+    right[line] = left + w;
+    return line;
+  });
 }
 
 /** #555: clock-hour spans (0 to 24, as the backend sends them and as #188
@@ -449,31 +479,32 @@ function Weekday({
   const yours = timed && start != null && end != null ? placed(hourSpans(start, end)) : null;
   const outside = placed(wd.outside);
   const holiday = holidayLine(days.holiday_rule);
+  // S4: an end made by the 6 am cut takes no label (#526 S6: the ruler's edge
+  // is not the window's start or end).  S11: a window that starts soon after
+  // the one before it ends sets its start label from its start, clear of that
+  // end label.
+  const caps = allowed.flatMap(({ a, b, cutA, cutB }, i) => {
+    const near = i > 0 && a - allowed[i - 1].b < NEAR;
+    return [
+      ...(cutA ? [] : [{ key: `a${a}`, at: a, text: clock(a), near, end: false }]),
+      ...(cutB ? [] : [{ key: `b${b}`, at: b, text: clock(b), near: false, end: true }]),
+    ];
+  });
+  const lines = capLines(caps);
   return (
     <>
       {verdict}
       <div className="whd-ruler" aria-hidden data-testid="hours-ruler">
-        <div className="whd-labels">
-          {/* S4: an end made by the 6 am cut takes no label (#526 S6: the
-              ruler's edge is not the window's start or end). */}
-          {allowed.flatMap(({ a, b, cutA, cutB }, i) => [
-            !cutA && (
-              // S11: a window that starts soon after the one before it ends
-              // sets its start label from its start, clear of that end label.
-              <span
-                key={`a${a}`}
-                className={`whd-cap${i > 0 && a - allowed[i - 1].b < NEAR ? " is-near" : ""}`}
-                style={{ left: pct(a) }}
-              >
-                {clock(a)}
-              </span>
-            ),
-            !cutB && (
-              <span key={`b${b}`} className="whd-cap is-end" style={{ left: pct(b) }}>
-                {clock(b)}
-              </span>
-            ),
-          ])}
+        <div className={`whd-labels${lines.includes(1) ? " has-line2" : ""}`}>
+          {caps.map(({ key, at, text, near, end }, i) => (
+            <span
+              key={key}
+              className={`whd-cap${end ? " is-end" : ""}${near ? " is-near" : ""}${lines[i] ? " is-line2" : ""}`}
+              style={{ left: pct(at) }}
+            >
+              {text}
+            </span>
+          ))}
         </div>
         <div className="whd-track">
           {allowed.map(({ a, b }) => (

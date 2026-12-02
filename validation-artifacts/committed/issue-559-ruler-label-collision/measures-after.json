@@ -1,0 +1,90 @@
+{
+ "390": {
+  "errors": [],
+  "rewritten": 2,
+  "hoursRow": "none",
+  "title": "Loveland's work hours",
+  "labelsHeight": 36,
+  "caps": [
+   {
+    "text": "7 am",
+    "cls": "whd-cap is-end",
+    "left": 13.77,
+    "right": 42.57,
+    "top": 0
+   },
+   {
+    "text": "8:30 am",
+    "cls": "whd-cap is-near",
+    "left": 46.42,
+    "right": 96.2,
+    "top": 0
+   },
+   {
+    "text": "4:30 pm",
+    "cls": "whd-cap is-end",
+    "left": 118.39,
+    "right": 169.11,
+    "top": 0
+   },
+   {
+    "text": "5:30 pm",
+    "cls": "whd-cap is-near is-line2",
+    "left": 155.92,
+    "right": 205.97,
+    "top": 18
+   }
+  ],
+  "sameLineGaps": [
+   "7 am | 8:30 am: 3.85 px",
+   "7 am | 4:30 pm: 75.82 px",
+   "8:30 am | 4:30 pm: 22.19 px"
+  ],
+  "insideBody": true,
+  "sideScroll": 0
+ },
+ "1440": {
+  "errors": [],
+  "rewritten": 2,
+  "hoursRow": "none",
+  "title": "Loveland's work hours",
+  "labelsHeight": 36,
+  "caps": [
+   {
+    "text": "7 am",
+    "cls": "whd-cap is-end",
+    "left": 22.2,
+    "right": 50.99,
+    "top": 0
+   },
+   {
+    "text": "8:30 am",
+    "cls": "whd-cap is-near",
+    "left": 67.47,
+    "right": 117.25,
+    "top": 0
+   },
+   {
+    "text": "4:30 pm",
+    "cls": "whd-cap is-end",
+    "left": 206.77,
+    "right": 257.48,
+    "top": 0
+   },
+   {
+    "text": "5:30 pm",
+    "cls": "whd-cap is-near is-line2",
+    "left": 252.72,
+    "right": 302.77,
+    "top": 18
+   }
+  ],
+  "sameLineGaps": [
+   "7 am | 8:30 am: 16.48 px",
+   "7 am | 4:30 pm: 155.78 px",
+   "8:30 am | 4:30 pm: 89.52 px"
+  ],
+  "insideBody": true,
+  "sideScroll": 0
+ }
+}
