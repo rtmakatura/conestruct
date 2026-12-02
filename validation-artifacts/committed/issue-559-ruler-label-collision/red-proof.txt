@@ -1,0 +1,11 @@
+# #559 red proof
+
+The new test "#559 S1: Loveland's shape puts 5:30 pm on a second line; Lakewood's
+and Denver's labels stay on one" (conestruct/site/components/WorkHoursDialog.test.tsx),
+run against HEAD's WorkHoursDialog.tsx and globals.css (d1e2b48d, before the fix):
+
+ FAIL  components/WorkHoursDialog.test.tsx > #555: both views run 6 am to 6 am > #559 S1: Loveland's shape puts 5:30 pm on a second line; Lakewood's and Denver's labels stay on one
+AssertionError: expected { block: false, ?(1) } to deeply equal { block: true, ?(1) }
+      Tests  1 failed | 66 skipped (67)
+
+With the fix: Tests  67 passed (67).
