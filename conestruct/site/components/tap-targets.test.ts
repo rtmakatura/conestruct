@@ -22,7 +22,9 @@ function block(selector: string): string {
 describe("R138 tap targets", () => {
   it("the segmented control frames with an inset shadow, not a border", () => {
     const seg = block(".workbench .a-seg");
-    expect(seg).toMatch(/height:\s*44px/);
+    // #563: at least 44 px, so a label wrapped at 200% text grows the frame.
+    expect(seg).toMatch(/min-height:\s*44px/);
+    expect(seg).not.toMatch(/(^|[^-])height:/m);
     expect(seg).toMatch(/box-shadow:\s*inset 0 0 0 1px/);
     expect(seg).not.toMatch(/\bborder:/);
   });

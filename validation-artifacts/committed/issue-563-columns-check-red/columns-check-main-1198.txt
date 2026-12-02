@@ -1,0 +1,5 @@
+# main 1c7c3274, unchanged script, SIZES=1198x930, all phases (stopped after the 100% run: its What phase errored)
+== 45 PASS lines ==
+1198x930 ERRORS what: locator.click: Timeout 30000ms exceeded.
+1198x930 WHAT open FAIL | div.a-body > div.w-what > div[what-about] > div[what-about-grid] | 2 columns (div[cell-reduction], div[cell-work-dates]) | bottoms 0 px | last buttons 32.25 px
+1198x930 WHAT open FAIL | div.w-what > div[what-measured] > div[what-measured-panel] > div[what-road-grid] | 2 columns (div[cell-lane-width], div[cell-carriageway]) | bottoms 0 px | last buttons 14.75 px

@@ -5961,7 +5961,10 @@ input[type="number"] {
    chip's own treatment (P11). */
 .workbench .a-seg {
   display: grid;
-  height: 44px;
+  /* #563: at least 44 px, not exactly: at 200% text an option's label can
+     wrap ("One-way"), and the frame grows with it instead of the option
+     spilling out under it.  At 100% every option is one line, so 44 px. */
+  min-height: 44px;
   /* R138: the frame is an inset shadow, not a border, so each option
      fills the whole 44 px track (a 1 px border left the buttons 42). */
   box-shadow: inset 0 0 0 1px var(--rule);
