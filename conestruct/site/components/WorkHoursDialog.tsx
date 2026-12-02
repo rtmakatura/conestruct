@@ -56,10 +56,12 @@ const NEAR = 4;
 // #559 (R145 self-ruled S1): a label that would overlap the one before it on
 // the ruler's label line drops to a second line.  CHOSEN: widths estimated at
 // 390, the narrowest ruler (292 px track, 12.17 px an hour), at 7.5 px a
-// character (measured 7.2: "3:30 pm" 50.3 px, "7 am" 28.8 px), with 2 px clear.
+// character (measured 7.2: "3:30 pm" 50.3 px, "7 am" 28.8 px).  #560 (R145
+// self-ruled S2), CHOSEN: 8 px clear, wider than two of the labels' own word
+// spaces (about 3.5 px at 12.5 px), so two labels never read as one.
 const PX_PER_HOUR = 292 / (E - S);
 const PX_PER_CHAR = 7.5;
-const CLEAR_PX = 2;
+const CLEAR_PX = 8;
 const DAY_NAMES = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 
 const pct = (x: number) => `${(((x - S) / (E - S)) * 100).toFixed(2)}%`;

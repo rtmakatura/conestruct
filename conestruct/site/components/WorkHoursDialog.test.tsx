@@ -839,7 +839,7 @@ describe("#555: both views run 6 am to 6 am", () => {
     expect(css).toMatch(/\.workbench \.whd-cap\.is-near \{\s*transform: none;/);
   });
 
-  it("#559 S1: Loveland's shape puts 5:30 pm on a second line; Lakewood's and Denver's labels stay on one", () => {
+  it("#559 S1, #560 S2: a label less than 8 px clear of the one before it drops to a second line (Loveland's, Lakewood's); Denver's stay on one", () => {
     const lines = () => {
       const ruler = screen.getByTestId("hours-ruler");
       return {
@@ -859,17 +859,20 @@ describe("#555: both views run 6 am to 6 am", () => {
       start: 9,
       end: 15,
     });
+    // #560 S2: "8:30 am" is 3.85 px after "7 am" at 390 (estimated 3.3), under
+    // the 8 px minimum, so it drops too; "5:30 pm" stays clear of it on line 2.
     expect(lines()).toEqual({
       block: true,
       caps: [
         ["7 am", false],
-        ["8:30 am", false],
+        ["8:30 am", true],
         ["4:30 pm", false],
         ["5:30 pm", true],
       ],
     });
     cleanup();
-    // Lakewood's shape (the closest pairs the list offers, 2 and 2.5 hours).
+    // Lakewood's shape: "6 pm" is 5.27 px after "3:30 pm" at 390 (estimated
+    // 4.2), under the 8 px minimum (#560 S2); "9 am" is 2 hours after "7 am".
     open({
       block: kinds({
         allowed: [
@@ -881,14 +884,58 @@ describe("#555: both views run 6 am to 6 am", () => {
       start: 9,
       end: 15,
     });
-    expect(lines().block).toBe(false);
-    expect(lines().caps.every(([, two]) => !two)).toBe(true);
+    expect(lines()).toEqual({
+      block: true,
+      caps: [
+        ["7 am", false],
+        ["9 am", false],
+        ["3:30 pm", false],
+        ["6 pm", true],
+      ],
+    });
     cleanup();
     open({ block: denverBlock(denverDays("inside")), start: 9, end: 15 });
     expect(lines().block).toBe(false);
     const css = readFileSync(join(__dirname, "..", "app", "globals.css"), "utf-8").replace(/\r\n/g, "\n");
     expect(css).toMatch(/\.workbench \.whd-labels\.has-line2 \{\s*height: 36px;/);
     expect(css).toMatch(/\.workbench \.whd-cap\.is-line2 \{\s*top: 18px;/);
+  });
+
+  // #560 (S3): the three placed() paths no test pinned, mounted.
+  it("#560 S3: a span whose start equals its end draws nothing", async () => {
+    open({ block: kinds({ allowed: [[12, 12]] }), start: 9, end: 15 });
+    const ruler = screen.getByTestId("hours-ruler");
+    expect(ruler.querySelector(".whd-band")).toBeNull();
+    expect(ruler.querySelector(".whd-cap")).toBeNull();
+    const days = await week();
+    expect(days.slice(0, 5).map((d) => d.querySelectorAll(".whd-band").length)).toEqual([0, 0, 0, 0, 0]);
+  });
+
+  it("#560 S3: an allowed window of 8 pm to midnight on its own is labelled 8 pm and midnight", () => {
+    open({ block: kinds({ allowed: [[20, 24]] }), start: 9, end: 15 });
+    const ruler = screen.getByTestId("hours-ruler");
+    expect(spans(ruler, ".whd-band", "left", "width")).toEqual([["58.33%", "16.67%"]]);
+    expect([...ruler.querySelectorAll(".whd-cap")].map((c) => c.textContent)).toEqual(["8 pm", "midnight"]);
+  });
+
+  it("#560 S3: outside spans 10 pm to midnight and midnight to 2 am draw as one piece in a week column", async () => {
+    open({
+      block: kinds(
+        {
+          outside: [
+            [22, 24],
+            [0, 2],
+          ],
+        },
+        "outside",
+      ),
+      start: 22,
+      end: 2,
+    });
+    const days = await week();
+    for (const d of days.slice(0, 5)) {
+      expect(spans(d, ".whd-yours.is-out", "top", "height")).toEqual([["66.67%", "16.67%"]]);
+    }
   });
 
   it("the sizes hold: a 28 px track and 240 px columns (globals.css)", () => {
@@ -1005,9 +1052,10 @@ describe("#556: the no-closures key, hours with no street class, the week note",
     for (const d of days) expect(d.querySelector(".whd-yours.is-unchecked")).toBeNull();
   });
 
-  it("b: the hollow bar is dashed and unfilled, so it differs by shape (globals.css)", () => {
+  it("b: the hollow bar is dashed and filled only with the ground, so it differs by shape (globals.css)", () => {
+    // #560 (S1): the ground, not ink, so the midnight line doesn't show through.
     expect(css()).toMatch(
-      /\.workbench \.whd-yours\.is-unchecked \{\s*background: transparent;\s*border: 1px dashed var\(--ink-faint\);\s*\}/,
+      /\.workbench \.whd-yours\.is-unchecked \{\s*background: var\(--da-ground\);\s*border: 1px dashed var\(--ink-faint\);\s*\}/,
     );
   });
 
@@ -1162,7 +1210,7 @@ describe("#561: the key names the hollow bar; a body with more below is flagged"
       /\.workbench \.whd-key\.is-unchecked \{\s*height: 6px;\s*border: 1px dashed var\(--ink-faint\);\s*\}/,
     );
     expect(css()).toMatch(
-      /\.workbench \.whd-yours\.is-unchecked \{\s*background: transparent;\s*border: 1px dashed var\(--ink-faint\);\s*\}/,
+      /\.workbench \.whd-yours\.is-unchecked \{\s*background: var\(--da-ground\);\s*border: 1px dashed var\(--ink-faint\);\s*\}/,
     );
   });
 

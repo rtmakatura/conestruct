@@ -6706,8 +6706,10 @@ input[type="number"] {
 /* Round 3 (#531, S24, Rule 10): on a no-record day your hours are not
    checked, so they never take the inside ink: a hollow dashed bar.
    #556 (S4): the same bar when no street class is set. */
+/* #560 (S1): filled with the ground, not ink, so the midnight line under it
+   doesn't show through and the bar still reads as an outline (Rule 10). */
 .workbench .whd-yours.is-unchecked {
-  background: transparent;
+  background: var(--da-ground);
   border: 1px dashed var(--ink-faint);
 }
 /* #561 (R145 S2): the key's swatch for it: the bar's own 6 px and its own

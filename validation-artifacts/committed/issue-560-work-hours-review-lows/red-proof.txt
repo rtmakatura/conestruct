@@ -1,0 +1,12 @@
+#560 red proof: the fix applied (CLEAR_PX 2 -> 8; the hollow bar filled with
+--da-ground), the old tests unchanged.
+Command: npx vitest run --reporter=dot components/WorkHoursDialog.test.tsx
+
+ FAIL  #555 > #559 S1: Loveland's shape puts 5:30 pm on a second line; Lakewood's and Denver's labels stay on one
+ FAIL  #556 > b: the hollow bar is dashed and unfilled, so it differs by shape (globals.css)
+ FAIL  #561 > S2: the swatch is the bar's own dashed rule and 6 px (globals.css)
+      Tests  3 failed | 64 passed (67)
+
+All three are the pins the rulings change (S2: Lakewood's "6 pm" leaves the
+first line; S1: the bar's fill is the ground, not transparent). Each is
+updated in the same commit as the fix.

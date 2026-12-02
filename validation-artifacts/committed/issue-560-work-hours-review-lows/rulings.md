@@ -38,8 +38,14 @@ from Ryan. Check against #559's survey of every record on file: Lakewood's
 "6 pm" (estimated 4.2 px) and Loveland's "8:30 am" (3.3 px) move to the second
 line, at every width, since the line is decided from the 390 estimate. Loveland's
 "5:30 pm" stays on the second line, clear of "8:30 am" there. The next closest
-pair, Centennial's (17.44 px measured), and Denver's and the rest stay on the
-first line.
+pair is Lakewood's own 7 am | 9 am (9.93 px measured at 390, #555
+`missions/ux-spacing-round/issue-555/measures-labels.json`; estimated 9.33 px,
+1.33 px over the minimum), which stays on the first line, as do Denver's
+3:30 pm | 8 pm (estimated 13.5 px), Centennial's (17.44 px measured) and the
+rest. #559's survey left the 7 am | 9 am pair out. The independent reviewer
+re-ran every record in `data/jurisdictions/*.json` through the backend's
+`_allowed_spans` for each street class and both day kinds: only the two labels
+above change line.
 
 ## S3 (R145 self-ruled): the three `placed()` gaps get mounted tests
 
